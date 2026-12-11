@@ -17,6 +17,14 @@ plugin_manager { action: "install_bundle", target: "<本仓库绝对路径>" }
 
 装完侧栏面板列表出现 **ESP 实验台**。入口 id 是 `esp-labs`，插件行 id 也叫 `esp-labs`。
 
+## 截图
+
+指南由本插件的 `/esp-labs/` 路由提供，以下是用无头 Chrome 打开该路由的实拍：
+
+| 首页（实验台） | 引脚图 | 代码阅读器 |
+|---|---|---|
+| ![实验台首页](docs/media/guide-home.png) | ![引脚与供电](docs/media/guide-pins.png) | ![读取固件源码](docs/media/guide-code.png) |
+
 ## 结构
 
 ```
