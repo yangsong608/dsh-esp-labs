@@ -1,0 +1,43 @@
+# Third-party notices
+
+## esp-labs-web
+
+The web application shipped in `app/` is an unmodified build of
+**agharsallah/esp-labs-web** — https://github.com/agharsallah/esp-labs-web
+pinned at `UPSTREAM.json` → `web.commit`.
+
+Copyright (c) 2026 Abderrehmen Gharsallah. MIT License (see `LICENSE`).
+
+Changes made for this repository, all applied to build output only (no upstream source file is
+edited, and the upstream build itself is unmodified):
+
+- source maps (`.map`, 498 files, 21 MiB) removed;
+- `sw.js` and `workbox-*.js` removed, so the PWA service worker is not registered on the harness
+  origin.
+
+Notices retained: the upstream MIT copyright line in `LICENSE`, the author credit in the panel's
+header bar, and this file.
+
+## esp-labs (firmware corpus)
+
+The code reader displays sources from **agharsallah/esp-labs** —
+https://github.com/agharsallah/esp-labs pinned at `UPSTREAM.json` → `firmware.commit`.
+
+Copyright (c) 2026 Abderrehmen Gharsallah. MIT License.
+
+## Espressif reference material
+
+The datasheet reader under `app/reference/` carries text and figures from Espressif's ESP32-S3
+documentation, redistributed upstream in `docs-llm/esp32-s3/`. They belong to Espressif Systems
+and are used here for citation inside the guide, as upstream intends.
+
+## Fonts
+
+The guide requests Archivo and IBM Plex Mono from Google Fonts at runtime (not bundled). Both are
+licensed under the SIL Open Font License 1.1.
+
+## Names and marks
+
+"ESP32" and "ESP32-S3" are trademarks of Espressif Systems. "DeepSeek Harness" and "DSH" refer to
+the harness this plugin runs in. This repository is an independent integration and is not endorsed
+by the upstream author or by Espressif.

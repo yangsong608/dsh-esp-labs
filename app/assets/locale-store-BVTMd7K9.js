@@ -1,0 +1,2 @@
+import{i as e}from"./locales-BM3vqC6y.js";import{n as t,t as n}from"./storage-Cd43mPAO.js";var r=n(`esp-locale`,`auto`),i={get:()=>{let t=r.get();return e(t)?t:`auto`},subscribe:r.subscribe,set:e=>r.set(e)},a=()=>t(i),o=()=>typeof navigator>`u`?[]:navigator.languages??[navigator.language];export{i as n,a as r,o as t};
+//# sourceMappingURL=locale-store-BVTMd7K9.js.map

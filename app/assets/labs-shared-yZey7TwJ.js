@@ -1,0 +1,2 @@
+var e={screen:{previewSoon:`پیش‌نمایش همراه با این آزمایشگاه می‌آید.`,nextView:`دکمه: نمای بعدی`,label:`صفحهٔ شبیه‌سازی‌شدهٔ {{lesson}}: {{views}} نما`,withHint:`{{label}}. {{hint}}`},gallery:{soon:`همراه با این آزمایشگاه می‌آید.`,views:`نمای صفحه`,example:`نمونه‌ای از نمای {{view}}`}};export{e as default};
+//# sourceMappingURL=labs-shared-yZey7TwJ.js.map

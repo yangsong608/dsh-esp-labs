@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "ESP Labs bench guide",
+    "description": "The ESP32-S3 bench guide inside DSH: live pinout, lessons with simulators, a code reader for the lab firmware and the bench log, in 11 languages. Served from a local route, no network needed.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "name": "dsh-esp-labs",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "ESP32-S3 bench guide inside DSH: pinout, lessons, simulators and code reader, served from a local route.",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "app",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "NOTICE",
+    "UPSTREAM.json"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "sync": "node scripts/sync-upstream.mjs",
+    "verify": "node scripts/verify-client.mjs && node scripts/verify-route.mjs",
+    "verify:client": "node scripts/verify-client.mjs",
+    "verify:route": "node scripts/verify-route.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  }
+}
